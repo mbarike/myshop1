@@ -1,0 +1,130 @@
+/* Style général navbar*/
+.navbar {
+  background-color: rgb(230, 155, 208);
+}
+/* Style général du logo*/
+.logo {
+  margin-left: 20px;
+}
+/* Style général du Footer */
+.footer {
+  background-color: #b0afb1;
+  text-align: center;
+
+}
+
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+/* Style général du main */
+.main {
+  flex: 1;
+}
+/* Style général produits*/
+.produits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+/* Style général du carte produits */
+.carte-produit {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+/* Style général des image */
+.carte-produit img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+/* Style général du Hero */
+.hero {
+  padding: 80px 2rem;
+  text-align: center;
+  background: #d3a1c1;
+  background-image: url(/src/assets/produit.jpg); 
+}
+/* Style général du section1 */
+.section1 {
+  height: 100vh;
+  padding: 80px 2rem;
+  text-align: center;
+  background: #f2eeee;
+}
+/* Style général du section 2 */
+.section2 {
+  height: 100vh;
+  padding: 80px 2rem;
+  text-align: center;
+  background: #8cdee7;
+}
+/* Style général des boutons Accueil,produits et contact*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  height: 64px;
+ 
+}
+/*  aussi Style général des liens Accueil,produits et contact   */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  
+}
+/* Style général Utilisateur */
+
+
+
+/* Style général du bouton LOGIN */
+.btn-outline {
+  padding: 8px 20px;          
+  font-size: 16px;            
+  font-weight: bold;          
+  color: #333;                
+  background-color: transparent; 
+  border: 2px solid #333;    
+  border-radius: 8px;         
+  cursor: pointer;            
+  transition: all 0.3s ease;  
+}
+
+/* Effet au survol */
+.btn-outline:hover {
+  background-color: #333;    
+  color: #fff;               
+  transform: scale(1.05);    
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+}
+
+/* Effet au clic */
+.btn-outline:active {
+  transform: scale(0.95);    
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+
+
+.users-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px;
+}
+
+.user-card{
+  width: 18%;
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+}
